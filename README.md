@@ -1,5 +1,7 @@
 # Extract Appmon 3D models from the 3DS game
 
+How to extract the 3D models from [Digimon Universe Appli Monsters](https://wikimon.net/Digimon_Universe_Appli_Monsters_(3DS)) for Nintendo 3DS.
+
 ## Extract the files:
 
 Extract the RomFS. You can use [Azahar](https://github.com/azahar-emu/azahar/releases):  
