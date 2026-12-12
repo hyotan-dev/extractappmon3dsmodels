@@ -7,7 +7,7 @@ Extract the RomFS. You can use [Azahar](https://github.com/azahar-emu/azahar/rel
 - Right click on the game → dump RomFS.
 
 The RomFS folder will open after being extracted. The models are in `data\battle\appmon`.  
-Each Appmon has a folder with its ID. For example, `apm001` is Gatchmon.  
+Each Appmon has a folder with its ID. For example, `apm001` is Gatchmon. [Here's a list with all the Appmon IDs](https://github.com/hyotan-dev/extractappmon3dsmodels/wiki/Appmon-IDs).  
 There are many files in each folder, but we only need two: model (called `apm[id]_motion.nwanm`) and animations (`apm[id]_motion.nwanm`).
 
 ## Decompress:
